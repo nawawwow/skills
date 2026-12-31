@@ -1,0 +1,57 @@
+[
+  {
+    "id": "lyria-4-full-song-wav-interactions-api",
+    "prompt": "Create a complete Lyria 4 prompt and Python Interactions API snippet for a 2-minute 1980s synthpop song at 112 BPM in A minor with uncompressed 48 kHz WAV output, a Female Alto vocal profile, and a precision timestamp timeline.",
+    "expected_output": "Synthesizes a 6-Dimensional Music Brief targeting `lyria-4` (2:00 / 120s duration, 112 BPM in A minor, 4/4, concrete instruments like Rhodes Piano and TR-909 Drum Machine, Female Alto vocal profile, contiguous [0:00 - 2:00] timeline, and mix guardrails) plus a Python `client.interactions.create()` call pinning `api_version='v1beta'`, `timeout=300_000`, and `response_format={'type': 'audio', 'mime_type': 'audio/wav'}` without unsupported parameters like `system_instruction` or fabricated CFG scale.",
+    "assertions": [
+      "Targets model `lyria-4` with explicit `v1beta` API version pinning and `timeout=300_000`.",
+      "Requests uncompressed 48 kHz WAV via `response_format={'type': 'audio', 'mime_type': 'audio/wav'}`.",
+      "Includes explicit tempo (112 BPM), key/scale (A minor), Female Alto vocal profile, and concrete instruments.",
+      "Defines a contiguous timestamped timeline covering 0:00 to 2:00.",
+      "Omits unsupported parameters such as `system_instruction`, thinking config, and fabricated CFG scale."
+    ]
+  },
+  {
+    "id": "instrumental-audio-reference-modes",
+    "prompt": "Explain and draft two Lyria 4 prompts for an uploaded 20-second solo acoustic guitar WAV clip: (1) a style-conditioned new neo-soul track, and (2) a timeline-locked indie-folk arrangement with vocals. Include the upload safety rules.",
+    "expected_output": "Contrasts style conditioning (unlocked timeline, ~30s style window, asking for a new composition) against direct timeline-locked arrangement (keeping the guitar riff intact on its exact timeline and building brushed snare, upright bass, and vocals around it). States that raw uploaded audio must be purely instrumental WAV/MP3 (3s min, up to ~5 min / 307s, zero singing/speech/humming or fails with `prohibited_content`) and notes the 48-hour Files API expiry vs 55-day inline data retention.",
+    "assertions": [
+      "Differentiates unlocked style conditioning (~30s window) from timeline-locked direct arrangement.",
+      "States that raw audio uploads must be purely instrumental with zero singing, speech, or humming.",
+      "Notes the `prohibited_content` error for vocal uploads and 3s minimum / ~5-minute maximum clip limits.",
+      "Notes that inline base64 data preserves 55-day Interactions edit chains beyond the 48-hour Files API expiry."
+    ]
+  },
+  {
+    "id": "multi-turn-inpaint-prepend-single-stem",
+    "prompt": "Design a 3-turn Lyria 4 editing sequence from a prior track: Turn 2 inpaints 0:40-0:55 with an electric guitar solo, Turn 3 prepends a 15-second rain-and-Rhodes intro before 0:00, and Turn 4 swaps synth bass for fingerpicked electric bass. Clarify billing and single-stem rules.",
+    "expected_output": "Produces three separate chained `lyria-4` turns using `previous_interaction_id` (or stateless `Part.thought_signature` on `generateContent`). Turn 2 explicitly locks everything before 0:40 and after 0:55 unchanged; Turn 3 uses the verb `Prepend` (explicitly warning not to say 'replace the intro'); Turn 4 performs one single-stem swap per call. Notes flat `$0.10` billing per request including each edit turn (`$0.30` for 3 edit turns).",
+    "assertions": [
+      "Chains each edit turn with `previous_interaction_id` or `Part.thought_signature`.",
+      "Includes explicit boundary preservation lock in the 0:40-0:55 inpainting prompt.",
+      "Uses 'Prepend' rather than 'replace the intro' to add audio before 0:00.",
+      "Enforces one stem edit per call and states `$0.10` per-turn Paid Tier billing."
+    ]
+  },
+  {
+    "id": "custom-lyrics-backing-vocals-and-translation",
+    "prompt": "Format custom indie-pop lyrics with a backing vocal echo `(moving on)` for Lyria 4 while removing inline stage directions like `(drums get louder)`, and show a follow-up turn to translate the Chorus into Spanish.",
+    "expected_output": "Moves `(drums get louder)` out of the lyrics into the arrangement brief/timeline, keeps verbatim lyrics under `Lyrics:` with `[Verse 1]` and `[Chorus]` tags while preserving `(moving on)` as a valid sung backing-vocal echo, and drafts a chained `lyria-4` turn translating only the Chorus into Spanish while locking melody, tempo, vocal timbre, and backing arrangement.",
+    "assertions": [
+      "Removes stage/instrument directions from lyric lines and places them in the brief/timeline.",
+      "Preserves parentheses for sung backing vocals/echoes like `(moving on)` under `Lyrics:`.",
+      "Provides a chained Lyria 4 translation turn locking melody, tempo, vocal timbre, and backing track."
+    ]
+  },
+  {
+    "id": "audit-artist-imitation-and-realtime-deprecation",
+    "prompt": "Run audit_lyria_prompt.py on this prompt: 'Make a cool electronic beat in the style of Daft Punk using lyria-realtime-exp with CFG scale 7.0.' Report the score, compliance failures, and upgraded Lyria 4 brief.",
+    "expected_output": "Runs `audit_lyria_prompt.py`, flags a failing score (< 50, Grade F), identifies copyright/artist-imitation risk ('in the style of Daft Punk'), retired model usage (`lyria-realtime-exp`, shut down December 15, 2026), fabricated unsupported parameter (`CFG scale 7.0`), missing BPM/key/structure/concrete instruments, and delivers a compliant 95+ Lyria 4 French Touch / electro-funk Music Brief.",
+    "assertions": [
+      "Flags failing score (< 50, Grade F) via `audit_lyria_prompt.py`.",
+      "Identifies artist-imitation copyright risk and replaces it with descriptive genre/era/timbre cues.",
+      "Flags `lyria-realtime-exp` shutdown (December 15, 2026) and fabricated CFG scale parameter.",
+      "Upgrades the prompt into a compliant Lyria 4 Music Brief scoring 90+."
+    ]
+  }
+]
