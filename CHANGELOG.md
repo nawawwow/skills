@@ -7,17 +7,20 @@ and this project adheres to [Semantic Versioning 2.0.0](https://semver.org/spec/
 
 ## [Unreleased]
 
+## [0.4.0] - 2026-12-31
+
 ### Added
 
 - **Generative Audio & Music Production**:
-  - `lyria-prompt-craft`: Comprehensive music prompt engineering and studio co-production skill for **Google Lyria 4 (`lyria-4`)**, `lyria-3.5`, and `lyria-3-clip-preview`. Covers 48 kHz stereo MP3/WAV `v1beta` Integrations (`Interactions API` + `generateContent`), 6-Dimensional Music Briefs with official Lyria genre/instrument/mood/singer-profile keyword banks, arrow and `[M:SS - M:SS]` timelines, purely instrumental audio references (style conditioning vs. timeline-locked arrangement), multi-turn localized inpainting, outpainting (`Extend`, `Prepend`, `Insert`), single-stem edits (`Isolate`, `Remove`, `Add`, `Swap`), safety/copyright block handling, SynthID + C2PA provenance, and `Lyria RealTime` retirement migration. Bundles strictly typed zero-dependency CLI tools `craft_lyria_prompt.py` and `audit_lyria_prompt.py`.
+  - `lyria-prompt-craft`: Comprehensive music prompt engineering and studio co-production skill for **Google Lyria 4 (`lyria-4`)**, `lyria-3.5`, and `lyria-3-clip-preview`. Covers 48 kHz stereo MP3/WAV `v1beta` integrations (`Interactions API` + `generateContent`), 6-Dimensional Music Briefs with official Lyria genre/instrument/mood/singer-profile keyword banks, arrow and `[M:SS - M:SS]` timelines, purely instrumental audio references (style conditioning vs. timeline-locked arrangement), multi-turn localized inpainting, outpainting (`Extend`, `Prepend`, `Insert`), single-stem edits (`Isolate`, `Remove`, `Add`, `Swap`), safety/copyright block handling, SynthID + C2PA provenance, and `Lyria RealTime` retirement migration. Bundles strictly typed zero-dependency CLI tools `craft_lyria_prompt.py` and `audit_lyria_prompt.py`.
 - **Brand Strategy, UI/UX & Design Systems**:
   - `create-design-md`: AI design system `DESIGN.md` engineering skill conforming to the Google Stitch and `@google/design.md` open specification (`version: alpha`). Supports YAML Front Matter and Interleaved YAML token modes across 6 curated archetypes, pure-prose Stitch conversion, all 11 official `@google/design.md` linter rules, a 12-point (100-score) quality rubric, and export to Tailwind v3/v4 and W3C DTCG `tokens.json`. Bundles standalone zero-dependency CLI tools `inspect_design_tokens.py`, `generate_design_md.py`, `audit_design_md.py`, and `export_design_md.py`.
 
 ### Changed
 
-- **AI Coding Agent Engineering**:
+- **AI Coding Agent Engineering & Repository Governance**:
   - Renamed skill `create-agents` to `create-agents-md` (and updated bundled scripts `generate_agents_md.py`, `audit_agents_md.py`, `migrate_agents_md.py`) across documentation, evaluation metadata, and license notices.
+  - Synchronized root `AGENTS.md` with the global AI coding agent constitution, pragmatic issue-first GitHub Flow, semi-linear merge rules, remote-write safety boundaries, and verified DocOps/Python quality gates.
 
 ## [0.3.0] - 2026-11-17
 
@@ -109,7 +112,8 @@ and this project adheres to [Semantic Versioning 2.0.0](https://semver.org/spec/
 - Built-in regex secret scanning in `git-commit` preventing accidental credential commits (API tokens, private keys, AWS secrets).
 - Invariant anti-hallucination protocols across theological reference skills ensuring verified source texts.
 
-[Unreleased]: https://github.com/ahmadmcer/skills/compare/v0.3.0...HEAD
-[0.3.0]: https://github.com/ahmadmcer/skills/compare/v0.2.0...v0.3.0
-[0.2.0]: https://github.com/ahmadmcer/skills/compare/v0.1.0...v0.2.0
-[0.1.0]: https://github.com/ahmadmcer/skills/releases/tag/v0.1.0
+[Unreleased]: https://github.com/nawawwow/skills/compare/v0.4.0...HEAD
+[0.4.0]: https://github.com/nawawwow/skills/compare/v0.3.0...v0.4.0
+[0.3.0]: https://github.com/nawawwow/skills/compare/v0.2.0...v0.3.0
+[0.2.0]: https://github.com/nawawwow/skills/compare/v0.1.0...v0.2.0
+[0.1.0]: https://github.com/nawawwow/skills/releases/tag/v0.1.0
