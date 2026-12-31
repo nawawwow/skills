@@ -1,0 +1,86 @@
+[
+  {
+    "query": "Craft a high-fidelity Lyria 4 prompt for a 2-minute 1980s synthpop track at 112 BPM in A minor with a timestamped timeline and v1beta Interactions API WAV payload.",
+    "should_trigger": true
+  },
+  {
+    "query": "How do I use an instrumental audio reference with lyria-4 to lock a solo piano sketch to its timeline and build an indie-pop band around it?",
+    "should_trigger": true
+  },
+  {
+    "query": "Write a multi-turn Lyria 4 editing workflow that inpaints 0:40 to 0:55 with an electric guitar solo, swaps the synth bass for electric bass, and prepends a 15-second intro.",
+    "should_trigger": true
+  },
+  {
+    "query": "Explain how to chain stateful edits with previous_interaction_id versus stateless Part.thought_signature on generateContent for lyria-4.",
+    "should_trigger": true
+  },
+  {
+    "query": "Create a 30-second lo-fi hip hop clip prompt using lyria-3-clip-preview with Rhodes piano chords and strict instrumental-only enforcement.",
+    "should_trigger": true
+  },
+  {
+    "query": "Generate an image-to-music prompt for lyria-3.5 inspired by a desert sunset photo since lyria-4 does not accept image inputs.",
+    "should_trigger": true
+  },
+  {
+    "query": "Format my custom song lyrics for Lyria 4 with backing vocal echoes in parentheses while separating stage directions from lyric lines.",
+    "should_trigger": true
+  },
+  {
+    "query": "Audit my Lyria 4 prompt for missing BPM, key/scale, artist-imitation copyright risks, and multi-stem single-turn violations.",
+    "should_trigger": true
+  },
+  {
+    "query": "My old Lyria RealTime live.music.connect code stopped working after December 15, 2026. How do I migrate those weighted prompts to lyria-4?",
+    "should_trigger": true
+  },
+  {
+    "query": "Why did my Lyria 4 audio upload fail with prohibited_content, and how do I edit vocals in a song I already generated?",
+    "should_trigger": true
+  },
+  {
+    "query": "Write a Lyria 4 prompt in French for a romantic acoustic pop ballad and a follow-up turn to translate the Chorus into Spanish.",
+    "should_trigger": true
+  },
+  {
+    "query": "Outline my 80,000-word thriller novel using the 15-beat Save the Cat structure.",
+    "should_trigger": false
+  },
+  {
+    "query": "Rewrite this chapter in Level 4 Deep POV and remove all sensory filter words.",
+    "should_trigger": false
+  },
+  {
+    "query": "Determine the next SemVer bump and rotate the [Unreleased] section in CHANGELOG.md.",
+    "should_trigger": false
+  },
+  {
+    "query": "Scaffold a Diataxis documentation portal using VitePress and audit for broken relative links.",
+    "should_trigger": false
+  },
+  {
+    "query": "Generate a high-converting root README.md with badges, quickstart, and prerequisites.",
+    "should_trigger": false
+  },
+  {
+    "query": "Commit my staged git diff with a Conventional Commits 1.0.0 message and secret leak check.",
+    "should_trigger": false
+  },
+  {
+    "query": "Quote John 3:16 in ESV and provide Greek grammatical analysis.",
+    "should_trigger": false
+  },
+  {
+    "query": "Verify the chain of narration for this Hadith in Sahih al-Bukhari.",
+    "should_trigger": false
+  },
+  {
+    "query": "Define our company's brand identity, voice and tone pillars, and Tailwind design tokens.",
+    "should_trigger": false
+  },
+  {
+    "query": "Compose a live-coded acid techno loop in Sonic Pi using Ruby live_loop blocks.",
+    "should_trigger": false
+  }
+]
