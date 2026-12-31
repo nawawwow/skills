@@ -26,6 +26,7 @@ flowchart LR
     D -->|Storytelling| I["novel-architect / novel-storytelling"]
     D -->|Theology & Exegesis| J["christianity / islamic / jewish"]
     D -->|Brand & UI/UX Design| K["branding-process / create-design-md / ui-ux-design / figcraft-workflows"]
+    D -->|Generative Audio & Music| L["lyria-prompt-craft"]
 ```
 
 ---
@@ -98,6 +99,12 @@ git clone https://github.com/ahmadmcer/skills.git .agents
 | **[`ui-ux-design`](skills/ui-ux-design/)**             | Full-lifecycle UI/UX engineering: cognitive UX laws, 8-state component lifecycle, 8pt spatial grid, WCAG 2.2 AA accessibility, anti-slop craft, and modern Agent UX. | [SKILL.md](skills/ui-ux-design/SKILL.md)       | `audit_ui_ux.py`, `generate_component_spec.py`                                                   |
 | **[`figcraft-workflows`](skills/figcraft-workflows/)** | End-to-end interface design, design systems, prototyping, Dev Mode handoff, and collaborative boards via FigCraft MCP server and `figcraft-cli`.                     | [SKILL.md](skills/figcraft-workflows/SKILL.md) | FigCraft MCP & `figcraft-cli`                                                                    |
 
+### 🎵 Generative Audio & Music Production
+
+| Skill                                                  | Focus                                                                                                                                                                         | Documentation                                  | Tools Included                                   |
+| :----------------------------------------------------- | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :--------------------------------------------- | :----------------------------------------------- |
+| **[`lyria-prompt-craft`](skills/lyria-prompt-craft/)** | Google Lyria 4 (`lyria-4`), Lyria 3.5, and Lyria 3 Clip prompt engineering, 48 kHz MP3/WAV `v1beta` API payloads, instrumental audio references, and multi-turn stem editing. | [SKILL.md](skills/lyria-prompt-craft/SKILL.md) | `craft_lyria_prompt.py`, `audit_lyria_prompt.py` |
+
 ### 🖋 Creative Writing & Narrative Architecture
 
 | Skill                                                  | Focus                                                                                                                                                       | Documentation                                  | Tools Included                                                     |
@@ -153,6 +160,10 @@ python skills/project-documentation/scripts/scaffold_docs.py --generator vitepre
 # 5. Audit UI markup for WCAG 2.2 accessibility and scaffold an 8-state component
 python skills/ui-ux-design/scripts/audit_ui_ux.py --file src/components/Dashboard.tsx
 python skills/ui-ux-design/scripts/generate_component_spec.py --name AgentTaskCard --type agent-card
+
+# 6. Craft and audit a Google Lyria 4 music prompt and v1beta WAV payload
+python skills/lyria-prompt-craft/scripts/craft_lyria_prompt.py --genre "1980s Synthpop" --key "A minor" --bpm 112 --duration 120 --format wav --json-api
+python skills/lyria-prompt-craft/scripts/audit_lyria_prompt.py --file prompt.txt --model lyria-4
 ```
 
 ---
@@ -185,7 +196,7 @@ npx markdownlint-cli2 "**/*.md"
 ```text
 .
 ├── .github/                          # Issue templates, PR templates, and Copilot bridge
-├── skills/                           # 18 production Agent Skills
+├── skills/                           # 19 production Agent Skills
 │   ├── branding-process/             # Brand strategy & design tokens
 │   ├── changelog-versioning/         # SemVer 2.0.0 & Keep a Changelog 1.1.0
 │   ├── christianity-scriptural-references/ # Biblical exegesis & SBL citations
@@ -196,6 +207,7 @@ npx markdownlint-cli2 "**/*.md"
 │   ├── git-commit/                   # Conventional Commits 1.0.0 engine
 │   ├── islamic-scriptural-references/# Qur'an, Hadith authentication & UmmahAPI
 │   ├── jewish-scriptural-references/ # Tanakh, Talmud, and rabbinic citations
+│   ├── lyria-prompt-craft/           # Google Lyria 4 prompting & multi-turn editing
 │   ├── mermaid-diagram/              # Production Mermaid v11/v12 diagram engineering
 │   ├── novel-architect/              # Plotting, beat sheets, and character arcs
 │   ├── novel-storytelling/           # Deep POV, sensory craft, and micro-tension
@@ -232,6 +244,7 @@ python skills/skill-creator/scripts/validate_skill.py skills/<skill-name>
 ## Third-Party Notices & Trademarks
 
 - **Claude** and **Anthropic** are trademarks of Anthropic PBC.
+- **Lyria** and **SynthID** are trademarks of Google LLC.
 - **Skills.sh** is operated by Vercel Inc.
 - **GitHub** and **Copilot** are trademarks of GitHub, Inc.
 

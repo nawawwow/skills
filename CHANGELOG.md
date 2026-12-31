@@ -9,6 +9,8 @@ and this project adheres to [Semantic Versioning 2.0.0](https://semver.org/spec/
 
 ### Added
 
+- **Generative Audio & Music Production**:
+  - `lyria-prompt-craft`: Comprehensive music prompt engineering and studio co-production skill for **Google Lyria 4 (`lyria-4`)**, `lyria-3.5`, and `lyria-3-clip-preview`. Covers 48 kHz stereo MP3/WAV `v1beta` Integrations (`Interactions API` + `generateContent`), 6-Dimensional Music Briefs with official Lyria genre/instrument/mood/singer-profile keyword banks, arrow and `[M:SS - M:SS]` timelines, purely instrumental audio references (style conditioning vs. timeline-locked arrangement), multi-turn localized inpainting, outpainting (`Extend`, `Prepend`, `Insert`), single-stem edits (`Isolate`, `Remove`, `Add`, `Swap`), safety/copyright block handling, SynthID + C2PA provenance, and `Lyria RealTime` retirement migration. Bundles strictly typed zero-dependency CLI tools `craft_lyria_prompt.py` and `audit_lyria_prompt.py`.
 - **Brand Strategy, UI/UX & Design Systems**:
   - `create-design-md`: AI design system `DESIGN.md` engineering skill conforming to the Google Stitch and `@google/design.md` open specification (`version: alpha`). Supports YAML Front Matter and Interleaved YAML token modes across 6 curated archetypes, pure-prose Stitch conversion, all 11 official `@google/design.md` linter rules, a 12-point (100-score) quality rubric, and export to Tailwind v3/v4 and W3C DTCG `tokens.json`. Bundles standalone zero-dependency CLI tools `inspect_design_tokens.py`, `generate_design_md.py`, `audit_design_md.py`, and `export_design_md.py`.
 
